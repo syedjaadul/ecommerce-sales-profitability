@@ -63,6 +63,8 @@ This project presents an interactive Power BI dashboard designed to analyze e-co
 
 [View E-Commerce Sales & Profitability Dashboard (PDF)](./Ecommerce_Sales_Profitability.pdf)
 
+This PDF is a static export of the interactive Power BI report.
+
 ## Project Limitations
 
 This is a personal practice project. The reported figures are rounded dashboard values. The original Power BI file and source dataset are pending upload.
