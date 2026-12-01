@@ -1,54 +1,76 @@
 # E-Commerce Sales & Profitability Analysis
 
-**Power BI | E-Commerce Analytics | Business Intelligence | MIS Reporting**
+**Power BI | E-Commerce Analytics | MIS Reporting**
 
 ## Project Overview
-This personal portfolio project presents an e-commerce dashboard for monitoring sales, profitability, product performance, customer rankings and payment preferences.
+
+This project presents an interactive Power BI dashboard designed to analyze e-commerce sales, profitability, customer purchasing patterns, product performance and geographical sales distribution.
 
 ## Business Objectives
-- Monitor sales, profit, quantity and average sales.
-- Compare monthly profitability and identify periods requiring investigation.
-- Analyze product categories, customer rankings and state-wise sales.
-- Understand payment mode distribution.
+
+- Monitor overall sales and profitability.
+- Analyze monthly business performance.
+- Evaluate product category performance.
+- Identify customer purchasing patterns.
+- Analyze payment mode preferences.
+- Compare state-wise sales performance.
 
 ## Key Performance Indicators
 
-| KPI | Reported value |
-| --- | ---: |
-| Total sales amount | 438K |
-| Total profit | 37K |
-| Total quantity | 6K |
-| Average sales | 291.85 |
-| Approximate profit margin (calculated from rounded totals) | 8.4% |
+| KPI | Reported Value |
+|---|---:|
+| Total Sales | 438K |
+| Total Profit | 37K |
+| Total Quantity | 6K |
+| Average Sales | 291.85 |
+| Approximate Profit Margin | 8.4% |
 
 ## Dashboard Features
-- Sales and profitability KPI cards
+
+- Interactive KPI cards
 - Monthly profit analysis
-- Product category and payment mode analysis
+- Product category analysis
 - Customer rankings
+- Payment mode distribution
 - State-wise sales analysis
 
-## Key Findings
-- The reported sales and profit totals imply an approximate overall profit margin of 8.4%.
-- Sales volume alone is insufficient to assess profitability; the monthly profit and product analyses provide complementary perspectives.
-- Customer rankings, payment preferences and geographical sales comparisons provide starting points for investigating business performance.
+## Key Business Insights
+
+- The dashboard reports approximately 37K in profit against 438K in sales.
+- Monthly profit analysis helps identify periods requiring further investigation.
+- Product category analysis supports inventory and sales planning.
+- Customer rankings help identify valuable customer segments.
+- Payment mode analysis provides insights into customer payment preferences.
 
 ## Business Recommendations
-- Investigate low-profit periods and assess associated costs and discounts.
-- Compare category-level profitability before prioritizing inventory.
-- Evaluate payment preferences alongside transaction costs and customer experience.
-- Review regional demand and customer purchasing patterns before allocating marketing resources.
 
-## Tools and Skills Demonstrated
-Microsoft Power BI Desktop, dashboard development, KPI reporting, sales analysis, profitability analysis, customer segmentation and business data visualization.
+- Investigate low-profit months and product categories.
+- Develop customer retention strategies.
+- Evaluate regional sales and profitability.
+- Monitor revenue and profit margins regularly.
+- Optimize inventory based on product performance.
+
+## Tools and Technologies
+
+- Microsoft Power BI Desktop
+- Data Visualization
+- Business Intelligence
+- KPI Monitoring
+- Sales and Profitability Analysis
+- MIS Reporting
 
 ## Dashboard Preview
-The dashboard PDF is pending upload.
 
-## Data and Limitations
-This is a personal practice project. The original PBIX file and source dataset are pending upload. The reported KPI values are rounded, and the underlying calculations, currency, metric definitions and data transformations have not been independently verified.
+[View E-Commerce Sales & Profitability Dashboard (PDF)](./Ecommerce_Sales_Profitability.pdf)
+
+## Project Limitations
+
+This is a personal practice project. The reported figures are rounded dashboard values. The original Power BI file and source dataset are pending upload.
 
 ## Author
-**Syed Jaadul Haq** — Data & MIS Professional | Ex-Accenture
+
+**Syed Jaadul Haq**
+
+Data & MIS Professional | Ex-Accenture
 
 [View my professional GitHub profile](https://github.com/syedjaadul)
